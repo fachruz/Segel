@@ -22,8 +22,8 @@ Producing a new ALLOW yourself needs two Jira accounts: one to report/
 implement, a different one to approve. That is the control working.
 
 ## Run the benchmark
-    node test/benchmark.js
-    node test/benchmark-incidents.js
+    node benchmark.js
+    node benchmark-incidents.js
 50/50 policy cases, 24/24 incident-pattern cases, self-approval
 ALLOWed: 0. Expected verdicts encode Segel policy choices and were
 written by the builder; this is a regression suite, not independent
