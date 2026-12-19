@@ -62,14 +62,14 @@ validator, the Queue, the Rovo agent, and the MCP tools.
   and cannot approve.
 
 ## Version transparency
-Marketplace listing submitted 15 Dec 2026 (review ECOHELP-198108)
-references build 3.7.0, which Ecoscanner flagged for asApp()
-authorization in two Rovo actions (AMS-82922, AMS-82923). Production
-is now 3.13.0: asUser() authorization, approval provenance,
-fail-closed attribution, stale-approval invalidation. Atlassian has
-been asked how to move the fixed build into the pending review.
-Privacy & Security questionnaire submitted 17 Dec 2026
-(ECOHELP-199030), pending approval.
+Version 3.13.0 was published PUBLIC on the Atlassian
+Marketplace on 17 Dec 2026: asUser() authorization, approval
+provenance, fail-closed attribution, stale-approval invalidation.
+Ecoscanner verification of the latest version is pending
+(tickets AMS-82922/AMS-82923, Pending Scanner Verification).
+Listing review ECOHELP-198108 is still pending, and the app
+banner is not yet public. Privacy & Security questionnaire
+submitted 17 Dec 2026 (ECOHELP-199030), pending approval.
 
 ## Known misses
 - Approver authorization (above) is the largest known gap.
