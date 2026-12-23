@@ -61,15 +61,7 @@ validator, the Queue, the Rovo agent, and the MCP tools.
   read:jira-work, storage:app. The Rovo agent has no Jira write scope
   and cannot approve.
 
-## Version transparency
-Version 3.13.0 was published PUBLIC on the Atlassian
-Marketplace on 17 Dec 2026: asUser() authorization, approval
-provenance, fail-closed attribution, stale-approval invalidation.
-Ecoscanner verification of the latest version is pending
-(tickets AMS-82922/AMS-82923, Pending Scanner Verification).
-Listing review ECOHELP-198108 is still pending, and the app
-banner is not yet public. Privacy & Security questionnaire
-submitted 17 Dec 2026 (ECOHELP-199030), pending approval.
+**Version transparency.** Segel 3.13.0 was published on the Atlassian Marketplace on 17 December 2026. As of 23 December 2026 the listing is live and publicly installable ("Get it now", Runs on Atlassian): https://marketplace.atlassian.com/apps/3399043076 The two Ecoscanner verification tickets (AMS-82922, AMS-82923) were still shown as "Pending Scanner Verification" at that check, with no Atlassian reply since our 19 December follow-up, so we do not claim a formal scanner pass until Atlassian closes those tickets.
 
 ## Known misses
 - Approver authorization (above) is the largest known gap.
